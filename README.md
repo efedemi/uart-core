@@ -38,7 +38,7 @@ iverilog -g2012 -o sim.out rtl/uart.sv tb/uart_tb.sv
 vvp sim.out            # TX->RX loopback, 6/6 self-checking
 ```
 
-## Design decisions (interview prep)
+## Design notes
 
 - **Oversampling + mid-bit sampling.** With `CLKS_PER_BIT` clocks per bit, the RX
   detects the start edge, waits half a bit to land in the *middle* of the start
